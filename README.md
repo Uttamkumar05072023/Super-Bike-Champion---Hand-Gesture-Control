@@ -51,13 +51,13 @@ It leverages **OpenCV**, **MediaPipe**, and **PyAutoGUI** to track your hand mov
 ## 📷 Demo 
 
 <p align="center">
-  <img src="image1.png" alt="Demo 1" width="600"/>
-  <img src="image2.png" alt="Demo 2" width="600"/>
+  <img src="image1.png" alt="Demo 1" width="500"/>
+  <img src="image2.png" alt="Demo 2" width="500"/>
 </p>
 
 <p align="center">
-  <img src="image3.png" alt="Demo 3" width="600"/>
-  <img src="image4.png" alt="Demo 4" width="600"/>
+  <img src="image3.png" alt="Demo 3" width="500"/>
+  <img src="image4.png" alt="Demo 4" width="500"/>
 </p>
 
 
