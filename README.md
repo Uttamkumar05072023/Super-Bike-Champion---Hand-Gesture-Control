@@ -35,7 +35,7 @@ It leverages **OpenCV**, **MediaPipe**, and **PyAutoGUI** to track your hand mov
 ## 🚀 Installation
 1. Clone the repository:  
    ```bash
-   git clone https://github.com/Uttamkumar05072023/Super-Bike-Gesture-Control.git
+   git clone <repository-url>
    cd Super-Bike-Gesture-Control
 
 2. Install the required dependencies:  
@@ -50,10 +50,10 @@ It leverages **OpenCV**, **MediaPipe**, and **PyAutoGUI** to track your hand mov
 
 ## 📷 Demo
 
-![Demo](image1.png)
-![Demo](image2.png)
-![Demo](image3.png)
-![Demo](image4.png)
+![Demo](image1.png, width=600)
+![Demo](image2.png, width=600)
+![Demo](image3.png, width=600)
+![Demo](image4.png, width=600)
 
 ## 👨‍💻 Author  
 
