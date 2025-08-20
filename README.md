@@ -50,14 +50,14 @@ It leverages **OpenCV**, **MediaPipe**, and **PyAutoGUI** to track your hand mov
 
 ## 📷 Demo
 
-![Demo]("image1.png")
-![Demo]("image2.png")
-![Demo]("image3.png")
-![Demo]("image4.png")
+![Demo](image1.png)
+![Demo](image2.png)
+![Demo](image3.png)
+![Demo](image4.png)
 
 ## 👨‍💻 Author  
 
 Developed by **Uttam Kumar**  
 
-- 🔗 GitHub: [Uttamkumar05072023](https://github.com/Uttamkumar05072023)  
+- 🔗 GitHub: [Uttamkumar](https://github.com/Uttamkumar05072023)  
 - 💼 LinkedIn: [Uttam Kumar](https://www.linkedin.com/in/uttam-kumar-88b7a9288/)
